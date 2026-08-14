@@ -1,0 +1,24 @@
+ЩО ЗАВАНТАЖУВАТИ В GITHUB
+
+Після розпакування архіву відкрийте папку shambala_prom_feed_fixed.
+Перетягніть у корінь репозиторію ВЕСЬ ВМІСТ папки:
+
+.github
+docs
+scraper.py
+requirements.txt
+README.md
+
+Правильна структура:
+
+shambala-prom-feed/
+├── .github/
+│   └── workflows/
+│       └── update-feed.yml
+├── docs/
+│   └── .gitkeep
+├── scraper.py
+├── requirements.txt
+└── README.md
+
+Не завантажуйте сам ZIP у репозиторій.
